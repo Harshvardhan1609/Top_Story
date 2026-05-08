@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+:root {
+  --bg-color: #1a1a2e;
+  --text-color: #ffffff;
+  --accent-color: #e74c3c;
+  --mario-red: #ff0000;
+  --mario-blue: #0000ff;
+  --mario-yellow: #ffff00;
+  --font-pixel: 'Press Start 2P', cursive;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-pixel);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: var(--font-pixel);
+  cursor: pointer;
+  border: none;
+  padding: 10px 20px;
+  background-color: var(--accent-color);
+  color: white;
+  transition: transform 0.2s, background-color 0.2s;
+  font-size: 0.8rem;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #c0392b;
+}
+
+a {
+  color: var(--mario-yellow);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+input {
+  font-family: var(--font-pixel);
+  padding: 10px;
+  border: 4px solid #fff;
+  background: #000;
+  color: #fff;
+  width: 100%;
+  margin-bottom: 20px;
+  font-size: 0.7rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border: 4px solid #fff;
+  max-width: 500px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.mario-title {
+  color: var(--mario-red);
+  font-size: 3rem;
+  text-shadow: 4px 4px #000;
+}
+
+/* Animations */
+@keyframes walk {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100vw); }
+}
+
+.walking-mario {
+  position: fixed;
+  bottom: 20px;
+  font-size: 2rem;
+  animation: walk 10s linear infinite;
+  z-index: -1;
+}

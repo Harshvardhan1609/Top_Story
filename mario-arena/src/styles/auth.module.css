@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+}
+
+.error {
+  color: #ff0000;
+  font-size: 0.6rem;
+  margin-bottom: 15px;
+}
+
+.link {
+  margin-top: 20px;
+  display: block;
+  font-size: 0.6rem;
+}
